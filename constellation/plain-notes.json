@@ -1,0 +1,113 @@
+{
+  "core": {
+    "desc": "Your global instructions. Claude reads them at the start of every session, in every folder."
+  },
+  "hub:memory": {
+    "desc": "Notes Claude has saved about you and how you like things done, grouped by the folder they belong to."
+  },
+  "hub:research": {
+    "desc": "Your research library: every report Claude has saved, plus the index it checks before searching."
+  },
+  "hub:skill": {
+    "desc": "Step-by-step guides Claude loads when a task needs them, like making a PDF or a spreadsheet."
+  },
+  "hub:mod": {
+    "name": "Plugins",
+    "desc": "Add-on packs you installed. Each can bring its own skills, tools and hooks."
+  },
+  "hub:model": {
+    "desc": "AI models. Only the ones something in your setup uses are lit up."
+  },
+  "hub:mcp": {
+    "desc": "MCP servers: connections that give Claude extra tools, like a browser it can drive or your Google and Notion accounts."
+  },
+  "hub:hook": {
+    "desc": "Automatic actions that run at set moments, like a sound when Claude finishes."
+  },
+  "group:skills-local": {
+    "name": "Your skills",
+    "desc": "Skills you added on this computer."
+  },
+  "group:skills-cloud": {
+    "name": "claude.ai skills",
+    "desc": "Skills that come from your claude.ai account."
+  },
+  "group:mods-plugins": {
+    "name": "Installed plugins",
+    "desc": "Plugins installed from plugin stores."
+  },
+  "group:hooks-yours": {
+    "desc": "Hooks you set up yourself."
+  },
+  "group:hooks-mods": {
+    "desc": "Hooks that came with installed plugins."
+  },
+  "skill:docs": {
+    "desc": "Makes shareable documents (reports, letters, guides, CVs) as Claude Docs that people can comment on and export to Word, PDF or Google Docs."
+  },
+  "skill:pdf": {
+    "desc": "Reads, makes and edits PDFs: pulls out text and tables, merges, splits, fills in forms and adds watermarks."
+  },
+  "skill:docx": {
+    "desc": "Makes and edits Word documents, including tracked changes, comments and templates."
+  },
+  "skill:pptx": {
+    "desc": "Makes, reads and edits PowerPoint presentations."
+  },
+  "skill:xlsx": {
+    "desc": "Makes, cleans up and edits spreadsheets (Excel and CSV), including formulas and charts."
+  },
+  "skill:computer-use": {
+    "desc": "Lets Claude use apps on your computer by taking screenshots, clicking and typing, with safety rules for sensitive apps."
+  },
+  "skill:deep-research": {
+    "desc": "Runs a big research job across many sources using helper agents, then writes it up as a full report."
+  },
+  "skill:chrome-browser": {
+    "desc": "How Claude uses your real Chrome browser (with your sign-ins) through the Claude in Chrome extension."
+  },
+  "skill:built-in-browser": {
+    "desc": "How Claude uses the browser pane inside the Claude desktop app."
+  },
+  "skill:google-workspace": {
+    "desc": "How Claude creates and changes Google Docs, Sheets and Slides in your Drive."
+  },
+  "mod:supabase": {
+    "desc": "Database tools for Supabase projects. Switched off right now."
+  },
+  "mod:frontend-design": {
+    "name": "Frontend Design",
+    "desc": "Anthropic's guide for building web pages that look distinctive rather than generic."
+  },
+  "mod:impeccable": {
+    "desc": "Design commands like critique, audit and polish, plus automatic checks that flag generic-looking pages."
+  },
+  "mcp:playwright": {
+    "name": "Playwright browser",
+    "desc": "A hidden Chromium browser Claude can drive: open pages, click, fill in forms and take screenshots."
+  },
+  "hook:impeccable/SessionStart inline": {
+    "name": "Impeccable: session setup",
+    "desc": "From the Impeccable design plugin. When a session starts, it gets its design checks ready (it shows “Preparing build session”)."
+  },
+  "hook:impeccable/PostToolUse inline": {
+    "name": "Impeccable: design check",
+    "desc": "From the Impeccable design plugin. Every time Claude edits or writes a file, it checks the change for design problems (it shows “Checking UI changes”)."
+  },
+  "hook:impeccable/Stop inline": {
+    "name": "Impeccable: deep design review",
+    "desc": "From the Impeccable design plugin. Every time Claude finishes a reply, it does a deeper design review of what changed (it shows “Design deep pass”)."
+  },
+  "group:mcp-connectors": {
+    "desc": "Your accounts linked through claude.ai, which Claude Code can use too."
+  },
+  "group:mcp-local": {
+    "desc": "MCP servers set up on this computer."
+  },
+  "mcp:claude.ai-Claude Docs": {
+    "desc": "Lets Claude create and edit shared documents with you that people can comment on and export."
+  },
+  "mcp:claude.ai-Indeed": {
+    "desc": "Lets Claude search jobs on Indeed, read job and company details, and see your resume."
+  }
+}

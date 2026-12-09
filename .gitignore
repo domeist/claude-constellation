@@ -1,0 +1,10 @@
+# personal data, rebuilt or recorded on this PC
+constellation/data.js
+open-sessions.json
+constellation/auto-notes.json
+*.tmp
+inspiration/
+__pycache__/
+node_modules/
+.impeccable/
+constellation/plain-notes.local.json

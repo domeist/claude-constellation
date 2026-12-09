@@ -1,0 +1,32 @@
+name: Tests
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"  # Mondays: the slow-to-start Mac run
+  workflow_dispatch:      # "Run workflow" button, also Mac only
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON((github.event_name == 'push' || github.event_name == 'pull_request') && '["ubuntu-latest","windows-latest"]' || '["macos-latest"]') }}
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: node --test constellation/test/*.test.mjs
+      - run: python test_restore.py
+      - name: Server starts and serves the page
+        run: |
+          mkdir -p ~/.claude
+          python serve.py &
+          sleep 3
+          curl -sf http://localhost:4747/constellation/ > /dev/null
+          curl -sf http://localhost:4747/constellation/data.js > /dev/null
